@@ -1,6 +1,6 @@
-FROM node:20-slim
+FROM node:26-slim
 
 WORKDIR /code
 
 COPY package.json package-lock.json ./
-RUN npm install
+RUN npm ci

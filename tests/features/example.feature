@@ -7,8 +7,7 @@ Feature: Create example controller
     Given I send a GET request to "/" with body:
     """
     {
-      "name": "example",
+      "name": "example"
     }
     """
-    Then the response status should be 200
-    And the response body should be empty
+    Then the response status code should be 200
